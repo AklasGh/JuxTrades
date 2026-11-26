@@ -1,8 +1,25 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { faqItems } from "@/lib/faq";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Frequently Asked Questions (FAQ)",
+  description:
+    "Answers to common questions about Juxtrades, Weltrade Partner Code 73649, 0% spread markup, SyntX vs. Pro/Micro accounts, KYC verification, and free VIP Telegram signals.",
+  alternates: {
+    canonical: "/faq",
+  },
+  openGraph: {
+    title: `Frequently Asked Questions | ${SITE_NAME}`,
+    description:
+      "Everything you need to know about registering with Weltrade Partner Code 73649, account setup, and free VIP Telegram access.",
+    url: `${SITE_URL}/faq`,
+  },
+};
 
 const additionalFaqs = [
   {
@@ -24,9 +41,46 @@ const additionalFaqs = [
 
 const allFaqs = [...faqItems, ...additionalFaqs];
 
+const faqStructuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: allFaqs.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: SITE_URL,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "FAQ",
+        item: `${SITE_URL}/faq`,
+      },
+    ],
+  },
+];
+
 export default function FaqPage() {
   return (
     <div className="relative flex min-h-screen flex-col bg-gradient-to-br from-[#E6EAFB] via-[#F3F5FD] to-[#E2E7FA] text-[#18143B]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
+      />
       <div
         aria-hidden="true"
         className="bg-brand-signals pointer-events-none absolute inset-0 opacity-45"

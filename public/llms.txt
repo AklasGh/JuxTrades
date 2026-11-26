@@ -1,0 +1,23 @@
+# Juxtrades
+
+> Official Verified Weltrade Partner Community (Partner Code: 73649). Free daily VIP Telegram trade signals, MT5 setup guides, and trading community support for Gold (XAUUSD), Forex, and 24/7 SyntX synthetic indices with 0% spread markup.
+
+## Key Facts
+- **Brand**: Juxtrades (Independent Introducing Partner for Weltrade)
+- **Official Partner Code**: `73649`
+- **Cost**: 100% free VIP Telegram access for traders registered under Partner Code `73649` (no subscription fees, no spread markup)
+- **Markets Covered**: Gold (`XAUUSD`), major Forex pairs, and 24/7 SyntX synthetic indices (`PainX`, `GainX`) on MetaTrader 5 (MT5)
+- **Public Telegram**: https://t.me/JuxTradeHub
+- **Official Partner Registration Link**: https://track.gowt.me/visit/?bta=73649&brand=weltrade
+
+## How to Join (3-Step Setup)
+1. **Register on Weltrade**: Open a Weltrade account using Partner Code `73649` (or transfer an unlinked existing account via `info@weltrade.com`).
+2. **Verify & Fund**: Complete KYC verification (e.g., Ghana Card with matching name) and fund your trading account directly in your Weltrade dashboard (MoMo, bank cards, or USDT).
+3. **Submit Client ID**: Submit your Weltrade Client ID in the Step 3 verification form to receive your private VIP Telegram invite link within 24 hours.
+
+## Pages
+- [Home](https://juxtrades.vercel.app/): Overview, partner benefits, 3-step setup guide, existing user transfer instructions, community perks, and top FAQs.
+- [FAQ](https://juxtrades.vercel.app/faq): Complete frequently asked questions covering spreads, verification timing, SyntX vs. Pro/Micro accounts, security, deposits, and free VIP access.
+
+## Important Notice
+Juxtrades never asks for account passwords or handles client funds. All deposits, trades, and withdrawals occur strictly inside the trader's own verified Weltrade account.
