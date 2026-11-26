@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { faqItems } from "@/components/Faq";
+import { faqItems } from "@/lib/faq";
 
 const additionalFaqs = [
   {
