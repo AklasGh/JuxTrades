@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Josefin_Sans, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const josefinSans = Josefin_Sans({
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       >
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
