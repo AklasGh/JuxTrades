@@ -5,6 +5,7 @@ import { WhyJoin } from "@/components/WhyJoin";
 import { SetupSteps } from "@/components/SetupSteps";
 import { ExistingUsers } from "@/components/ExistingUsers";
 import { CommunityPerks } from "@/components/CommunityPerks";
+import { SyntXMarkets } from "@/components/SyntXMarkets";
 import { Faq } from "@/components/Faq";
 import { Footer } from "@/components/Footer";
 import { faqItems } from "@/lib/faq";
@@ -57,7 +58,7 @@ const structuredData = [
         "@type": "HowToStep",
         position: 2,
         name: "Verify KYC & Fund Your Weltrade Account",
-        text: "Complete identity verification with your matching ID and fund your account directly inside your Weltrade dashboard via MoMo, card, or USDT.",
+        text: "Complete identity verification with your matching passport or national ID and fund your account directly inside your Weltrade dashboard via bank card, bank transfer, or USDT.",
         url: `${SITE_URL}/#setup`,
       },
       {
@@ -102,6 +103,7 @@ export default function Home() {
           <SetupSteps />
           <ExistingUsers />
           <CommunityPerks />
+          <SyntXMarkets />
           <Faq />
         </main>
         <Footer />

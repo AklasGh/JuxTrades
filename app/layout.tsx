@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   keywords: [
     "Juxtrades",
     "Weltrade partner code 73649",
-    "Weltrade Ghana",
+    "Weltrade trading",
     "free VIP forex signals",
     "Weltrade VIP Telegram signals",
     "SyntX synthetic indices signals",

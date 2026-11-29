@@ -12,7 +12,7 @@
 
 ## How to Join (3-Step Setup)
 1. **Register on Weltrade**: Open a Weltrade account using Partner Code `73649` (or transfer an unlinked existing account via `info@weltrade.com`).
-2. **Verify & Fund**: Complete KYC verification (e.g., Ghana Card with matching name) and fund your trading account directly in your Weltrade dashboard (MoMo, bank cards, or USDT).
+2. **Verify & Fund**: Complete KYC verification with a matching passport or national ID and fund your trading account directly in your Weltrade dashboard (bank card, bank transfer, or USDT).
 3. **Submit Client ID**: Submit your Weltrade Client ID in the Step 3 verification form to receive your private VIP Telegram invite link within 24 hours.
 
 ## Pages

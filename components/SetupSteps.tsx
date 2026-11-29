@@ -16,15 +16,43 @@ const PARTNER_LINK = "https://track.gowt.me/visit/?bta=73649&brand=weltrade";
 
 export function SetupSteps() {
   const [clientId, setClientId] = useState("");
-  const [email, setEmail] = useState("");
   const [contact, setContact] = useState("");
   const [agreed, setAgreed] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!clientId.trim() || !email.trim() || !contact.trim() || !agreed) return;
-    setSubmitted(true);
+    if (!clientId.trim() || !contact.trim() || !agreed || isSubmitting) return;
+
+    setIsSubmitting(true);
+    setSubmitError("");
+
+    try {
+      const res = await fetch("/api/submit-client-id", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          clientId: clientId.trim(),
+          contact: contact.trim(),
+          agreed,
+        }),
+      });
+
+      const data = (await res.json()) as { error?: string };
+
+      if (!res.ok) {
+        setSubmitError(data.error || "Submission failed. Please try again.");
+        return;
+      }
+
+      setSubmitted(true);
+    } catch {
+      setSubmitError("Network error. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -36,7 +64,7 @@ export function SetupSteps() {
         {/* Section Header */}
         <div className="mx-auto max-w-3xl text-center">
           <div className="inline-flex items-center rounded-full border border-[#4F35F3] bg-white px-5 py-2 text-base font-bold tracking-wide text-[#4F35F3] sm:text-lg">
-            <span>Step-by-Step Local Guide</span>
+            <span>3-Step Setup</span>
           </div>
 
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-[#18143B] sm:text-4xl">
@@ -81,8 +109,8 @@ export function SetupSteps() {
                   73649
                 </code>{" "}
                 is pasted into the Partner Code box before submitting, and
-                register using the exact same full name shown on your Ghana Card
-                or Passport and MoMo/Bank account.
+                register using the exact same full name shown on your passport or
+                national ID and your bank or payment account.
               </p>
             </div>
 
@@ -126,16 +154,8 @@ export function SetupSteps() {
                 (for 24/7 synthetic indices) or{" "}
                 <span className="font-semibold text-[#4F35F3]">Pro / Micro</span>{" "}
                 trading account on MT5, and fund your account directly inside
-                Weltrade using Mobile Money, Card, or Crypto.
+                Weltrade using bank card, bank transfer, or crypto.
               </p>
-            </div>
-
-            <div className="mt-6 rounded-xl border border-slate-200 bg-[#F7F8FA] px-4 py-3 text-xs text-[#524E70]">
-              <span className="font-semibold text-[#18143B]">
-                Minimum recommended balance:
-              </span>{" "}
-              <span className="font-mono font-bold text-[#4F35F3]">$[XX]</span>{" "}
-              to follow VIP signals safely.
             </div>
           </div>
         </div>
@@ -203,9 +223,9 @@ export function SetupSteps() {
                         onClick={() => {
                           setSubmitted(false);
                           setClientId("");
-                          setEmail("");
                           setContact("");
                           setAgreed(false);
+                          setSubmitError("");
                         }}
                         className="mt-4 text-xs font-semibold text-[#6E6A8D] underline hover:text-[#18143B]"
                       >
@@ -220,44 +240,23 @@ export function SetupSteps() {
                   className="space-y-4"
                   suppressHydrationWarning
                 >
-                  <div className="grid gap-4 sm:grid-cols-2">
-                    <div>
-                      <label
-                        htmlFor="weltrade-client-id"
-                        className="block text-base font-semibold text-[#343054]"
-                      >
-                        Weltrade Client ID
-                      </label>
-                      <input
-                        id="weltrade-client-id"
-                        type="text"
-                        required
-                        suppressHydrationWarning
-                        value={clientId}
-                        onChange={(e) => setClientId(e.target.value)}
-                        placeholder="e.g., 12345678"
-                        className="mt-1.5 w-full rounded-xl border border-slate-200 bg-[#F7F8FA] px-3.5 py-2.5 text-base text-[#18143B] placeholder:text-[#8C88A8] focus:border-[#4F35F3] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#4F35F3]/15"
-                      />
-                    </div>
-
-                    <div>
-                      <label
-                        htmlFor="weltrade-email"
-                        className="block text-base font-semibold text-[#343054]"
-                      >
-                        Email Used on Weltrade
-                      </label>
-                      <input
-                        id="weltrade-email"
-                        type="email"
-                        required
-                        suppressHydrationWarning
-                        value={email}
-                        onChange={(e) => setEmail(e.target.value)}
-                        placeholder="your@email.com"
-                        className="mt-1.5 w-full rounded-xl border border-slate-200 bg-[#F7F8FA] px-3.5 py-2.5 text-base text-[#18143B] placeholder:text-[#8C88A8] focus:border-[#4F35F3] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#4F35F3]/15"
-                      />
-                    </div>
+                  <div>
+                    <label
+                      htmlFor="weltrade-client-id"
+                      className="block text-base font-semibold text-[#343054]"
+                    >
+                      Weltrade Client ID
+                    </label>
+                    <input
+                      id="weltrade-client-id"
+                      type="text"
+                      required
+                      suppressHydrationWarning
+                      value={clientId}
+                      onChange={(e) => setClientId(e.target.value)}
+                      placeholder="e.g., 12345678"
+                      className="mt-1.5 w-full rounded-xl border border-slate-200 bg-[#F7F8FA] px-3.5 py-2.5 text-base text-[#18143B] placeholder:text-[#8C88A8] focus:border-[#4F35F3] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#4F35F3]/15"
+                    />
                   </div>
 
                   <div>
@@ -281,7 +280,7 @@ export function SetupSteps() {
 
                   <label
                     suppressHydrationWarning
-                    className="flex cursor-pointer items-start gap-2.5 pt-1 text-xs leading-relaxed text-[#524E70]"
+                    className="flex cursor-pointer items-start gap-2.5 pt-1 text-sm leading-relaxed text-[#524E70]"
                   >
                     <input
                       type="checkbox"
@@ -300,13 +299,22 @@ export function SetupSteps() {
                     </span>
                   </label>
 
+                  {submitError ? (
+                    <p className="text-sm font-medium text-red-600">
+                      {submitError}
+                    </p>
+                  ) : null}
+
                   <button
                     type="submit"
+                    disabled={isSubmitting}
                     suppressHydrationWarning
-                    className="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-[#432CE2]"
+                    className="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-[#432CE2] disabled:cursor-not-allowed disabled:opacity-70"
                   >
-                    Submit Client ID &amp; Get Free Setup PDF
-                    <ChevronRight className="h-4 w-4" />
+                    {isSubmitting
+                      ? "Submitting..."
+                      : "Submit Client ID & Get Free Setup PDF"}
+                    {!isSubmitting ? <ChevronRight className="h-4 w-4" /> : null}
                   </button>
                 </form>
               )}

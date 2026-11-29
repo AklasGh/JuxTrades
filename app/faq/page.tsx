@@ -30,7 +30,7 @@ const additionalFaqs = [
   {
     question: "7. How do I fund and withdraw from my Weltrade account?",
     answer:
-      "All deposits and withdrawals happen directly inside your verified Weltrade dashboard using Mobile Money (MoMo), bank cards, or crypto (USDT). Juxtrades never handles your funds.",
+      "All deposits and withdrawals happen directly inside your verified Weltrade dashboard using the payment methods available in your region—typically bank cards, bank transfer, or crypto (USDT). Juxtrades never handles your funds.",
   },
   {
     question: "8. Is there any monthly subscription fee for VIP Telegram signals?",

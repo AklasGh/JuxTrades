@@ -28,6 +28,6 @@ export const faqItems: FaqItem[] = [
   {
     question: "5. Why was my Weltrade verification or deposit delayed?",
     answer:
-      "The #1 cause of verification delays in Ghana is name mismatch or blurry ID edges. Always register with the exact name printed on your Ghana Card and payment account, and upload a bright, uncropped photo of both sides of your ID.",
+      "The #1 cause of verification delays is name mismatch or blurry ID edges. Always register with the exact name printed on your passport or national ID and your payment account, and upload a bright, uncropped photo of your ID documents.",
   },
 ];

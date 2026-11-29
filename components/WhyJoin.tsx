@@ -14,7 +14,7 @@ const comparisonRows: ComparisonRow[] = [
   {
     feature: "Official Weltrade Spreads & Execution",
     alone: "Standard",
-    withCode: "Exact Same (Zero Markup)",
+    withCode: "Exact Same (Zero Spread)",
     withCodeHighlight: true,
   },
   {
@@ -38,14 +38,14 @@ const comparisonRows: ComparisonRow[] = [
     feature: "MT5 & SyntX Lot-Size Setup Guide",
     alone: "None",
     aloneMuted: true,
-    withCode: "Free Instant PDF Guide",
+    withCode: "Shared Inside Telegram",
     withCodeHighlight: true,
   },
   {
-    feature: "Ghana Card KYC & MoMo Funding Tips",
+    feature: "KYC Verification & Funding Tips",
     alone: "Generic Help Articles",
     aloneMuted: true,
-    withCode: "Step-by-Step Local Guide",
+    withCode: "Step-by-Step Setup Guide",
     withCodeHighlight: true,
   },
 ];

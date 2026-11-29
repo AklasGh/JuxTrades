@@ -60,14 +60,14 @@ export function Navbar() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 rounded-full border border-[#4F35F3] bg-white px-4.5 py-2 text-sm font-semibold text-[#18143B] transition-colors hover:bg-slate-50"
           >
-            Free Telegram
+            Join Free Telegram
             <ChevronRight className="h-4 w-4 text-[#6E6A8D]" />
           </a>
           <Link
             href="#setup"
             className="inline-flex items-center gap-1 rounded-full bg-[#4F35F3] px-4.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
           >
-            Unlock VIP
+            Join Premium Telegram
             <ChevronRight className="h-4 w-4" />
           </Link>
         </div>
@@ -113,7 +113,7 @@ export function Navbar() {
               onClick={() => setMobileOpen(false)}
               className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#4F35F3] bg-white px-4 py-2.5 text-sm font-semibold text-[#18143B] transition-colors hover:bg-slate-50"
             >
-              Free Telegram
+              Join Free Telegram
               <ChevronRight className="h-4 w-4 text-[#6E6A8D]" />
             </a>
             <Link
@@ -121,7 +121,7 @@ export function Navbar() {
               onClick={() => setMobileOpen(false)}
               className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
             >
-              Unlock VIP
+              Join Premium Telegram
               <ChevronRight className="h-4 w-4" />
             </Link>
           </div>

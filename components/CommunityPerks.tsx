@@ -13,7 +13,7 @@ const perks = [
   {
     title: "Global KYC & Funding Checklist",
     description:
-      "Avoid stuck verifications and failed withdrawals. Get our simple visual checklist for passing ID verification on the first try and smoothly funding or withdrawing via cards, crypto (USDT), or local payment systems.",
+      "Avoid stuck verifications and failed withdrawals. Get our simple visual checklist for passing ID verification on the first try and smoothly funding or withdrawing via the payment methods available in your Weltrade dashboard.",
     iconSrc: "/icons/perk-kyc-checklist-3d.jpg",
     iconAlt: "Global KYC and Funding Checklist",
   },

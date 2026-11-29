@@ -5,7 +5,7 @@ import { PartnerCodeCopy } from "./PartnerCodeCopy";
 import { HeroShowcase, SignalArrowIcon } from "./HeroShowcase";
 
 const trustItems = [
-  "0% Spread Markup",
+  "Exact Same (Zero Spread)",
   "Never Share Passwords",
   "Works for New & Existing Traders",
 ];
@@ -31,7 +31,10 @@ export function Hero() {
 
             {/* Headline */}
             <h1 className="text-4xl font-bold tracking-tight text-[#18143B] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.12]">
-              Get Free VIP Trade Signals When You Trade on Weltrade.
+              Get{" "}
+              <span className="text-[#4F35F3]">free synthetic</span> and Forex{" "}
+              <span className="text-[#4F35F3]">VIP trade signals</span> when you
+              trade with Weltrade.
             </h1>
 
             {/* Sub-headline */}
@@ -42,7 +45,7 @@ export function Hero() {
               <span className="font-semibold text-[#4F35F3]">Official Deposit Bonuses</span> at
               zero extra cost? As a Verified Weltrade Partner Community, our VIP
               trading room is 100% free for traders registered under our partner
-              code. Same official spreads. Zero subscription fees.
+              code.
             </p>
 
             {/* Partner Code Pill */}
@@ -56,7 +59,7 @@ export function Hero() {
                 href="#setup"
                 className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
               >
-                Start 3-Step Setup
+                Join Premium Telegram
                 <ChevronRight className="h-4 w-4" />
               </Link>
 
