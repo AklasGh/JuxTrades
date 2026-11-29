@@ -227,7 +227,7 @@ export function SetupSteps() {
                           setAgreed(false);
                           setSubmitError("");
                         }}
-                        className="mt-4 text-xs font-semibold text-[#6E6A8D] underline hover:text-[#18143B]"
+                        className="mt-4 cursor-pointer text-xs font-semibold text-[#6E6A8D] underline hover:text-[#18143B]"
                       >
                         Submit another Client ID
                       </button>
@@ -309,7 +309,7 @@ export function SetupSteps() {
                     type="submit"
                     disabled={isSubmitting}
                     suppressHydrationWarning
-                    className="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-[#432CE2] disabled:cursor-not-allowed disabled:opacity-70"
+                    className="inline-flex w-full cursor-pointer items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-[#432CE2] disabled:cursor-not-allowed disabled:opacity-70"
                   >
                     {isSubmitting
                       ? "Submitting..."
