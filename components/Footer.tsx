@@ -56,7 +56,7 @@ export function Footer() {
             </span>{" "}
             Juxtrades is an independent introducing partner and is not owned or
             operated by Weltrade Ltd. We provide educational guides and market
-            commentary, not personalized financial advice.
+            insights, not personalized financial advice.
           </p>
           <p>
             <span className="font-semibold text-[#343054]">Risk Warning:</span>{" "}
