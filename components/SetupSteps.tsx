@@ -6,7 +6,6 @@ import {
   ChevronRight,
   CheckCircle2,
   ExternalLink,
-  FileDown,
 } from "lucide-react";
 import { PartnerCodeCopy } from "./PartnerCodeCopy";
 import { SignalArrowIcon } from "./HeroShowcase";
@@ -206,17 +205,10 @@ export function SetupSteps() {
                         Submitted!
                       </h4>
                       <p className="mt-1.5 text-base leading-relaxed text-[#524E70]">
-                        Download your Free MT5 &amp; SyntX Quick-Start Guide{" "}
-                        <a
-                          href="#setup-pdf"
-                          className="inline-flex items-center gap-1 font-semibold text-[#4F35F3] underline underline-offset-2 hover:text-[#432CE2]"
-                        >
-                          <FileDown className="h-3.5 w-3.5" />
-                          Here
-                        </a>
-                        . We check our official Weltrade partner list
-                        daily—expect your private VIP Telegram link in your
-                        messages within 24 hours!
+                        We&apos;ve received your Client ID! We check our
+                        official Weltrade partner list daily—once verified,
+                        we&apos;ll send your private VIP Telegram link and setup
+                        guides straight to your messages within 24 hours.
                       </p>
                       <button
                         type="button"
@@ -313,7 +305,7 @@ export function SetupSteps() {
                   >
                     {isSubmitting
                       ? "Submitting..."
-                      : "Submit Client ID & Get Free Setup PDF"}
+                      : "Submit Client ID & Get Premium Access"}
                     {!isSubmitting ? <ChevronRight className="h-4 w-4" /> : null}
                   </button>
                 </form>

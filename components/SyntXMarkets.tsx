@@ -229,7 +229,7 @@ export function SyntXMarkets() {
                 sectionId="setup"
                 className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
               >
-                Unlock VIP Access
+                Join Premium Telegram
                 <ChevronRight className="h-4 w-4" />
               </SectionLink>
             </div>
