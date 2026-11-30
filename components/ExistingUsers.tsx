@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { ArrowUpRight, Check, Copy, Mail } from "lucide-react";
+import { SectionLink } from "./SectionLink";
 
 const EMAIL_SUBJECT = "Partner Transfer Request – Client ID [Your Client ID]";
 const EMAIL_BODY =
@@ -132,13 +132,13 @@ export function ExistingUsers() {
                   Once Weltrade replies confirming the move, fill out Step 3
                   above with your Client ID to get your VIP Telegram link!
                 </p>
-                <Link
-                  href="#setup"
+                <SectionLink
+                  sectionId="setup"
                   className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full border border-[#4F35F3] bg-white px-4 py-2 text-sm font-semibold text-[#18143B] transition-colors hover:bg-slate-50"
                 >
                   Go to Step 3 Form
                   <ArrowUpRight className="h-3.5 w-3.5 text-[#6E6A8D]" />
-                </Link>
+                </SectionLink>
               </div>
             </div>
           </div>

@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { SectionLink } from "./SectionLink";
 
 const perks = [
   {
@@ -73,13 +73,13 @@ export function CommunityPerks() {
 
         {/* CTA Buttons */}
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
-          <Link
-            href="#setup"
+          <SectionLink
+            sectionId="setup"
             className="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2] sm:w-auto"
           >
             Join Premium Telegram
             <ChevronRight className="h-4 w-4" />
-          </Link>
+          </SectionLink>
 
           <a
             href="https://t.me/JuxTradeHub"

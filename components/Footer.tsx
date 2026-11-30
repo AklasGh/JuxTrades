@@ -1,11 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
+import { SectionLink } from "./SectionLink";
 
 const footerLinks = [
-  { label: "Why Join", href: "#why-join" },
-  { label: "3-Step Setup", href: "#setup" },
-  { label: "Existing Users", href: "#existing-users" },
-  { label: "FAQ", href: "#faq" },
+  { label: "Why Join", sectionId: "why-join" },
+  { label: "3-Step Setup", sectionId: "setup" },
+  { label: "Existing Users", sectionId: "existing-users" },
+  { label: "FAQ", sectionId: "faq" },
 ];
 
 export function Footer() {
@@ -37,13 +37,13 @@ export function Footer() {
           {/* Quick Links */}
           <nav className="flex flex-wrap items-center gap-5" aria-label="Footer Navigation">
             {footerLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
+              <SectionLink
+                key={link.sectionId}
+                sectionId={link.sectionId}
                 className="text-sm font-medium text-[#524E70] transition-colors hover:text-[#4F35F3]"
               >
                 {link.label}
-              </Link>
+              </SectionLink>
             ))}
           </nav>
         </div>

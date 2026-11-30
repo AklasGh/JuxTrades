@@ -1,6 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { SectionLink } from "./SectionLink";
 import { PartnerCodeCopy } from "./PartnerCodeCopy";
 import { HeroShowcase, SignalArrowIcon } from "./HeroShowcase";
 
@@ -55,13 +55,13 @@ export function Hero() {
 
             {/* CTA Buttons */}
             <div className="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center">
-              <Link
-                href="#setup"
+              <SectionLink
+                sectionId="setup"
                 className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
               >
                 Join Premium Telegram
                 <ChevronRight className="h-4 w-4" />
-              </Link>
+              </SectionLink>
 
               <a
                 href="https://t.me/JuxTradeHub"

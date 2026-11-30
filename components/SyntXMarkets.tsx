@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { ChevronDown, ChevronRight } from "lucide-react";
+import { SectionLink } from "./SectionLink";
 
 interface Instrument {
   name: string;
@@ -225,13 +225,13 @@ export function SyntXMarkets() {
             </p>
 
             <div className="mt-6 flex justify-center">
-              <Link
-                href="#setup"
+              <SectionLink
+                sectionId="setup"
                 className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
               >
                 Unlock VIP Access
                 <ChevronRight className="h-4 w-4" />
-              </Link>
+              </SectionLink>
             </div>
           </div>
         </div>
