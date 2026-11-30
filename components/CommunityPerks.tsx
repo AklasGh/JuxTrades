@@ -77,7 +77,7 @@ export function CommunityPerks() {
             href="#setup"
             className="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2] sm:w-auto"
           >
-            Start 3-Step Setup
+            Join Premium Telegram
             <ChevronRight className="h-4 w-4" />
           </Link>
 

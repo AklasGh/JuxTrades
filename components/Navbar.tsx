@@ -1,19 +1,36 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X, ChevronRight } from "lucide-react";
 
 const navLinks = [
-  { label: "Why Join", href: "#why-join" },
-  { label: "3-Step Setup", href: "#setup" },
-  { label: "Existing Users", href: "#existing-users" },
-  { label: "FAQ", href: "#faq" },
+  { label: "Why Join", id: "why-join", href: "/#why-join" },
+  { label: "3-Step Setup", id: "setup", href: "/#setup" },
+  { label: "Existing Users", id: "existing-users", href: "/#existing-users" },
+  { label: "FAQ", id: "faq", href: "/#faq" },
 ];
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
+
+  const handleSectionClick = (
+    e: MouseEvent<HTMLAnchorElement>,
+    sectionId: string,
+  ) => {
+    setMobileOpen(false);
+    if (pathname === "/") {
+      const target = document.getElementById(sectionId);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        window.history.replaceState(null, "", `/#${sectionId}`);
+      }
+    }
+  };
 
   return (
     <header className="sticky top-0 z-50 w-full px-4 pt-4 sm:px-6 lg:px-8">
@@ -45,6 +62,7 @@ export function Navbar() {
             <Link
               key={link.href}
               href={link.href}
+              onClick={(e) => handleSectionClick(e, link.id)}
               className="text-base font-medium text-[#524E70] transition-colors hover:text-[#18143B]"
             >
               {link.label}
@@ -64,7 +82,8 @@ export function Navbar() {
             <ChevronRight className="h-4 w-4 text-[#6E6A8D]" />
           </a>
           <Link
-            href="#setup"
+            href="/#setup"
+            onClick={(e) => handleSectionClick(e, "setup")}
             className="inline-flex items-center gap-1 rounded-full bg-[#4F35F3] px-4.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
           >
             Join Premium Telegram
@@ -98,7 +117,7 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                onClick={() => setMobileOpen(false)}
+                onClick={(e) => handleSectionClick(e, link.id)}
                 className="rounded-xl px-3 py-2.5 text-base font-medium text-[#343054] transition-colors hover:bg-slate-50 hover:text-[#18143B]"
               >
                 {link.label}
@@ -117,8 +136,8 @@ export function Navbar() {
               <ChevronRight className="h-4 w-4 text-[#6E6A8D]" />
             </a>
             <Link
-              href="#setup"
-              onClick={() => setMobileOpen(false)}
+              href="/#setup"
+              onClick={(e) => handleSectionClick(e, "setup")}
               className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#4F35F3] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#432CE2]"
             >
               Join Premium Telegram

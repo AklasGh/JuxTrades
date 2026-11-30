@@ -138,7 +138,7 @@ export function SyntXMarkets() {
 
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-[#18143B] sm:text-4xl">
             Understand What You Trade: Inside Weltrade&apos;s{" "}
-            <span className="text-[#4F35F3]">13 SyntX Instruments</span>
+            <span className="text-[#4F35F3]">SyntX Instruments</span>
           </h2>
 
           <p className="mt-4 text-base leading-relaxed text-[#524E70] sm:text-lg">

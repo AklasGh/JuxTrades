@@ -7,6 +7,7 @@ export const SITE_URL =
 export const SITE_NAME = "Juxtrades";
 export const PARTNER_CODE = "73649";
 export const TELEGRAM_URL = "https://t.me/JuxTradeHub";
+export const SUPPORT_TELEGRAM_URL = "https://t.me/JusticeGh11";
 export const PARTNER_LINK =
   "https://track.gowt.me/visit/?bta=73649&brand=weltrade";
 
