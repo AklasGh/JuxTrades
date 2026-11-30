@@ -14,8 +14,8 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 border-b border-slate-200 pb-8 sm:flex-row sm:items-center">
           {/* Left: Copyright & Partner Code */}
-          <div className="flex items-center gap-3">
-            <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#3A55F7]">
+          <div className="flex items-start gap-3 sm:items-center">
+            <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#3A55F7]">
               <Image
                 src="/logos/favikon.png"
                 alt="Juxtrades"
