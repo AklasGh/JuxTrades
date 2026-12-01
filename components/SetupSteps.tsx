@@ -152,7 +152,7 @@ export function SetupSteps() {
                 Open a <span className="font-semibold text-[#4F35F3]">SyntX</span>{" "}
                 (for 24/7 synthetic indices) or{" "}
                 <span className="font-semibold text-[#4F35F3]">Pro / Micro</span>{" "}
-                trading account on MT5, and fund your account directly inside
+                trading account for forex, and fund your account directly inside
                 Weltrade using bank card, bank transfer, or crypto.
               </p>
             </div>
