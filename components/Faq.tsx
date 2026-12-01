@@ -57,11 +57,14 @@ export function Faq() {
                   />
                 </button>
 
-                {isOpen && (
-                  <div className="border-t border-[#4F35F3]/15 bg-[#4F35F3]/[0.04] px-6 py-4 text-base leading-relaxed text-[#524E70] sm:text-lg">
-                    {item.answer}
-                  </div>
-                )}
+                <div
+                  hidden={!isOpen}
+                  className={`border-t border-[#4F35F3]/15 bg-[#4F35F3]/[0.04] px-6 py-4 text-base leading-relaxed text-[#524E70] sm:text-lg ${
+                    isOpen ? "block" : "hidden"
+                  }`}
+                >
+                  {item.answer}
+                </div>
               </div>
             );
           })}

@@ -4,7 +4,7 @@ import { SectionLink } from "./SectionLink";
 
 const perks = [
   {
-    title: "Clear VIP Setups (SyntX, Gold & Forex)",
+    title: "Clear VIP Setups (SyntX & Forex)",
     description:
       "Structured trade ideas with exact Entry, Stop-Loss (SL), and Take-Profit (TP) levels—focused on smart risk management rather than reckless gambling.",
     iconSrc: "/icons/perk-vip-setups-3d.jpg",

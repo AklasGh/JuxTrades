@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: "/api/",
       },
       {
         userAgent: [
@@ -16,9 +17,13 @@ export default function robots(): MetadataRoute.Robots {
           "OAI-SearchBot",
           "ChatGPT-User",
           "ClaudeBot",
+          "anthropic-ai",
           "PerplexityBot",
+          "Applebot-Extended",
+          "Meta-ExternalAgent",
         ],
         allow: "/",
+        disallow: "/api/",
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,

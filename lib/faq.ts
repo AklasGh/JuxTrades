@@ -18,7 +18,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "3. Which Weltrade account type should I open?",
     answer:
-      "If you want to trade 24/7 synthetic indices (like PainX/GainX), open a SyntX account on MT5. If you want to trade Gold (XAUUSD) and Forex pairs, open a Pro or Micro account. You can open multiple trading accounts under one Weltrade profile!",
+      "If you want to trade 24/7 synthetic indices (like PainX/GainX), open a SyntX account. If you want to trade Gold (XAUUSD) and Forex pairs, open a Pro or Micro account. You can open multiple trading accounts under one Weltrade profile!",
   },
   {
     question: "4. Do I ever send money or passwords to Juxtrades?",

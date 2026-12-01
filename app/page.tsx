@@ -14,6 +14,7 @@ import {
   SITE_DESCRIPTION,
   SITE_NAME,
   SITE_URL,
+  SUPPORT_TELEGRAM_URL,
   TELEGRAM_URL,
 } from "@/lib/site";
 
@@ -32,6 +33,18 @@ const structuredData = [
     logo: `${SITE_URL}/logos/favikon.png`,
     description: SITE_DESCRIPTION,
     sameAs: [TELEGRAM_URL],
+    knowsAbout: [
+      "Weltrade",
+      "SyntX Synthetic Indices",
+      "Forex Trading",
+      "Gold XAUUSD",
+      "MetaTrader 5",
+    ],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      url: SUPPORT_TELEGRAM_URL,
+    },
   },
   {
     "@context": "https://schema.org",
